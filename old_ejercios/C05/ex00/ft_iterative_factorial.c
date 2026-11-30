@@ -23,7 +23,8 @@ int	ft_iterative_factorial(int nb)
 	result = nb;
 	while (i != 0)
 	{
-		result = (result * i);
+		result = (result * i); //Factorial es que el numero que nos pasan se multiplica pero el numero o numero anteriores a llegar al 1 porque 
+				       //si lo multiplicas por 0 es 0.
 		i --;
 	}
 	return (result);
