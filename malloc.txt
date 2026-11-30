@@ -1,0 +1,11 @@
+MALLOC
+
+#include <stdlib.h>
+cuando acabamos de inyectar los valores al array de malloc siempre comprobamos que no sea NULL
+
+if (enteros == NULL)
+return (NULL);
+
+otra cosa importante SOLO SE AÑADE *enteros = ‘\0’; cuando estamos tratando char pero para int no se usa.
+
+Otra cosa importante como cualquier array que movemos con punteros es antes de retornar volverla al punto de partida.
